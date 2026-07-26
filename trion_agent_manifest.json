@@ -1,0 +1,38 @@
+[
+    {
+        "snapshotIdentifier": "SNAP-00001",
+        "telemetryMetrics": {
+            "monitoredCoreTemperature": 56.0,
+            "monitoredInputVoltage": 1.204,
+            "monitoredFrequency": 4081
+        },
+        "statisticalEvaluation": {
+            "observedGroundEfficiency": 92.67,
+            "calculatedSystemicDeviation": -2.62,
+            "trionAgentStateAlert": "OPTIMIZED_STABLE"
+        },
+        "optimizationControlParameters": {
+            "appliedOptimalTempWeight": -0.005,
+            "appliedOptimalVoltageMultiplier": 12.5,
+            "globalValidationCoefficientR2": 0.9631
+        }
+    },
+    {
+        "snapshotIdentifier": "SNAP-00002",
+        "telemetryMetrics": {
+            "monitoredCoreTemperature": 65.7,
+            "monitoredInputVoltage": 1.192,
+            "monitoredFrequency": 2978
+        },
+        "statisticalEvaluation": {
+            "observedGroundEfficiency": 90.72,
+            "calculatedSystemicDeviation": 0.38,
+            "trionAgentStateAlert": "OPTIMIZED_STABLE"
+        },
+        "optimizationControlParameters": {
+            "appliedOptimalTempWeight": -0.005,
+            "appliedOptimalVoltageMultiplier": 12.5,
+            "globalValidationCoefficientR2": 0.9631
+        }
+    }
+]
